@@ -4,7 +4,7 @@
 
 # Datenschutzerklärung – StepsBuddy
 
-**Stand:** Juli 2026
+**Stand:** August 2026
 
 ## 1. Verantwortlicher
 
@@ -56,9 +56,14 @@ Der Zugriff ist nur aktiv, wenn du ihn in den Android-Systemeinstellungen ausdr�
 - **Rechtsgrundlage:** Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch Freigabe in den Systemeinstellungen).
 
 ### 3.6 Tasker-Integration (optional)
-Die App kann Ereignisse und Zustandswerte (z. B. Verbindungsstatus, Geschwindigkeit, Akkustand) an die Automatisierungs-App **Tasker** auf demselben Gerät übermitteln, sofern du dort entsprechende Profile einrichtest. Diese Übermittlung erfolgt ausschließlich **lokal zwischen den Apps auf deinem Gerät**; StepsBuddy überträgt dabei nichts ins Internet. Was Tasker mit diesen Werten tut, bestimmst du über deine Tasker-Konfiguration; hierfür gilt die Datenschutzerklärung von Tasker.
+Die App kann Ereignisse und Zustandswerte (z. B. Verbindungsstatus, Geschwindigkeit, Akkustand) an die Automatisierungs-App **Tasker** oder andere mit dem Locale-Plugin-Schnittstellenstandard kompatible Automatisierungs-Apps auf demselben Gerät übermitteln, sofern du dort entsprechende Profile einrichtest. Diese Übermittlung erfolgt ausschließlich **lokal zwischen den Apps auf deinem Gerät**; StepsBuddy überträgt dabei nichts ins Internet. Was die Automatisierungs-App mit diesen Werten tut, bestimmst du über deren Konfiguration; hierfür gilt die Datenschutzerklärung der jeweiligen App.
 - **Speicherung:** keine durch StepsBuddy; Weiterverarbeitung gemäß deiner Tasker-Konfiguration.
 - **Rechtsgrundlage:** Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch Einrichtung).
+
+### 3.7 Locus-Map-Anbindung (optional)
+Wenn du die Navigations-Anbindung aktivierst und die App **Locus Map** auf demselben Gerät eine Zielführung ausführt, liest StepsBuddy von Locus die aktuellen **Navigationsanweisungen** (z. B. nächstes Abbiegemanöver, Entfernung, Straßenname) sowie die **Routengeometrie**, um sie im Bike-Computer anzuzeigen. Dieser Austausch erfolgt ausschließlich **lokal zwischen den Apps auf deinem Gerät**; StepsBuddy überträgt dabei nichts ins Internet und speichert die empfangenen Navigationsdaten nicht dauerhaft. Für die Verarbeitung in Locus Map gilt deren eigene Datenschutzerklärung.
+- **Speicherung:** keine dauerhafte Speicherung durch StepsBuddy.
+- **Rechtsgrundlage:** Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch Aktivierung der Funktion).
 
 ## 4. Optionale externe Verbindungen
 
@@ -99,7 +104,9 @@ Die App fordert Berechtigungen nur an, wenn die jeweils zugehörige Funktion akt
 - **Standort (GPS / Fused Location):** für Tour-Aufzeichnung, Wetterregion, Ortsnamen und das Anzeigen/Teilen des Standorts.
 - **Bluetooth / Geräte in der Nähe:** für die Verbindung zum E-Bike-System.
 - **Telefonstatus (READ_PHONE_STATE):** nur für die Anzeige des Mobilfunk-/Signalstatus im Bike-Computer (optional). Es wird keine Telefonnummer ausgelesen und kein Anruf getätigt.
+- **Bluetooth-Advertising:** um das Gerät im Kopplungsmodus für ein E-Bike-System sichtbar zu machen (optional); dabei wird eine technische Bluetooth-Kennung ausgesendet, aber keine personenbezogenen Daten.
 - **Vibration:** für haptische Rückmeldungen (z. B. Sturzhinweis-Alarm, Bedien-Feedback).
+- **Akku-Optimierung ignorieren:** auf deine Bestätigung hin, damit die Verbindung und die Tour-Aufzeichnung im Hintergrund nicht vom System beendet werden.
 - **Benachrichtigungen:** für Status- und Verbindungshinweise.
 - **Benachrichtigungszugriff („Zugriff auf Benachrichtigungen"):** nur für die optionale Mediensteuerung (siehe 3.5); es werden ausschließlich Medien-Wiedergabeinformationen ausgewertet.
 - **Overlay / „Über anderen Apps anzeigen":** für die Overlay-Anzeige (optional).
@@ -136,7 +143,7 @@ Bei Fragen zum Datenschutz: **hawkeyexp@gmail.com**
 
 # Privacy Policy – StepsBuddy
 
-**Last updated:** July 2026
+**Last updated:** August 2026
 
 ## 1. Controller
 
@@ -188,9 +195,14 @@ The access is only active if you explicitly grant it to StepsBuddy in the Androi
 - **Legal basis:** Art. 6(1)(a) GDPR (consent by granting access in the system settings).
 
 ### 3.6 Tasker integration (optional)
-The app can pass events and state values (e.g. connection status, speed, battery level) to the automation app **Tasker** on the same device, provided you set up corresponding profiles there. This exchange happens **exclusively locally between the apps on your device**; StepsBuddy transmits nothing to the internet in this process. What Tasker does with these values is determined by your Tasker configuration; Tasker's own privacy policy applies.
+The app can pass events and state values (e.g. connection status, speed, battery level) to the automation app **Tasker**, or other automation apps compatible with the Locale plug-in interface standard, on the same device, provided you set up corresponding profiles there. This exchange happens **exclusively locally between the apps on your device**; StepsBuddy transmits nothing to the internet in this process. What the automation app does with these values is determined by its configuration; the respective app's own privacy policy applies.
 - **Storage:** none by StepsBuddy; further processing according to your Tasker configuration.
 - **Legal basis:** Art. 6(1)(a) GDPR (consent by setting it up).
+
+### 3.7 Locus Map integration (optional)
+If you enable the navigation integration and the **Locus Map** app is running a route guidance on the same device, StepsBuddy reads the current **navigation instructions** from Locus (e.g. next turn, distance, street name) as well as the **route geometry**, in order to display them in the bike computer. This exchange happens **exclusively locally between the apps on your device**; StepsBuddy transmits nothing to the internet in this process and does not permanently store the received navigation data. Locus Map's own privacy policy applies to the processing within Locus Map.
+- **Storage:** no permanent storage by StepsBuddy.
+- **Legal basis:** Art. 6(1)(a) GDPR (consent given by enabling the feature).
 
 ## 4. Optional External Connections
 
@@ -231,7 +243,9 @@ The app requests permissions only when the corresponding feature is enabled:
 - **Location (GPS / Fused Location):** for ride recording, weather region, place names and displaying/sharing your location.
 - **Bluetooth / Nearby devices:** to connect to the e-bike system.
 - **Phone state (READ_PHONE_STATE):** only to display the mobile network/signal status in the bike computer (optional). No phone number is read and no call is made.
+- **Bluetooth advertising:** to make the device visible to an e-bike system in pairing mode (optional); a technical Bluetooth identifier is broadcast, but no personal data.
 - **Vibration:** for haptic feedback (e.g. crash-hint alarm, interaction feedback).
+- **Ignore battery optimizations:** upon your confirmation, so that the connection and ride recording are not terminated by the system in the background.
 - **Notifications:** for status and connection messages.
 - **Notification access:** only for the optional media control feature (see 3.5); media playback information only is evaluated.
 - **Overlay / "Display over other apps":** for the overlay display (optional).
